@@ -1,0 +1,160 @@
+/* packages/client/src/App.css */
+body {
+  font-family: sans-serif;
+  background-color: #f0f2f5;
+  color: #333;
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #fff;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+}
+
+h1, h2 {
+  color: #0056b3;
+}
+
+.performance-dashboard {
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+}
+
+.performance-metrics {
+  display: flex;
+  gap: 20px;
+  justify-content: space-around;
+}
+
+.metric-card {
+  text-align: center;
+  padding: 15px;
+  background-color: #e9ecef;
+  border-radius: 8px;
+  flex-grow: 1;
+}
+
+.metric-card h3 {
+  margin-top: 0;
+  color: #555;
+}
+
+.metric-card .value {
+  font-size: 2em;
+  font-weight: bold;
+  color: #28a745;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: left;
+}
+
+th {
+  background-color: #007bff;
+  color: white;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background-color: #fff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+thead {
+  background-color: #007bff;
+  color: white;
+}
+
+th, td {
+  padding: 12px 15px; 
+  text-align: left;
+  border-bottom: 1px solid #dee2e6; 
+}
+
+th {
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #f8f9fa; 
+}
+
+tbody tr:hover {
+  background-color: #e9ecef; 
+  cursor: pointer;
+}
+
+
+.performance-dashboard {
+  padding: 20px;
+  border: 1px solid #e0e0e0;
+  border-radius: 10px;
+  background-color: #fafafa;
+  margin-bottom: 30px;
+}
+
+.performance-dashboard h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #333;
+}
+
+.performance-metrics {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.metric-card {
+  text-align: center;
+  padding: 25px;
+  background-color: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.08); 
+  flex: 1; 
+  min-width: 200px; 
+}
+
+.metric-card h3 {
+  margin-top: 0;
+  color: #555;
+  font-size: 1.1em;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+}
+
+.metric-card .value {
+  font-size: 2.5em; 
+  font-weight: bold;
+  margin: 10px 0 0; 
+  color: #007bff; 
+}
+
+.metric-card.profit .value {
+  color: #28a745; 
+}
+
+.metric-card.loss .value {
+  color: #dc3545; 
+}
